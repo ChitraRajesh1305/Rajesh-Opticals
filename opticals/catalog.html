@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajesh Optical - Catalog</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0d1b2a;
+    color:white;
+}
+
+/* HEADER */
+header{
+    background: rgba(8, 20, 35, 0.95);   /* Header Background Added */
+    backdrop-filter: blur(8px);
+    padding:25px 80px;
+    display:flex;
+    align-items:center;
+    position:relative;
+    box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:600;
+}
+
+/* Center Navigation */
+nav{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#1ea0e9;
+}
+
+/* PAGE TITLE */
+.page-title{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.page-title h1{
+    font-size:42px;
+}
+
+/* COLLECTION GRID */
+.collection{
+    padding:50px 80px 100px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:35px;
+}
+
+.frame-card{
+   background:rgba(242, 243, 245, 0.08);
+    padding:20px;
+    border-radius:18px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.frame-card:hover{
+    transform:scale(1.07);
+    background:#73b8e1;
+
+}
+
+.frame-card img{
+    width:100%;
+    height:150px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.frame-card p{
+    font-size:16px;
+    font-weight:500;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header{
+        padding:20px;
+    }
+
+    .collection{
+        padding:30px 20px 80px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Rajesh Optical</div>
+    <nav>
+        <a href="landing.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Services.html">Services</a>
+        <a href="Catalog.html">Catalog</a>
+        <a href="Store.html">Store</a>
+    </nav>
+</header>
+
+<div class="page-title">
+    <h1>Power Glass Frames And Lens Collection</h1>
+</div>
+
+<section class="collection">
+
+    
+    <div class="frame-card">
+        <img src="https://i.pinimg.com/originals/d8/c2/b6/d8c2b6eb1da79000566bf2562eb5f319.jpg">
+        <p>Bold Black</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://thebuyspot.com/cdn/shop/products/DSC00112.jpg?v=1669028403">
+        <p>Matte Brown</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://th.bing.com/th/id/OIP.Lk_Ip9nhQsw8DuqyoFhpJAHaHa">
+        <p>Round Vintage</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://th.bing.com/th/id/OIP.wRFVTXGHVRnSmJjwbpwdlQHaHa">
+        <p>Gold Premium</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.N2Ch6ajo4h-a9WZEmTlZOQHaIp">
+        <p>Blue Light Frame</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://cdn.shopify.com/s/files/1/2611/2064/products/signature-rimless-eye-frames-round-front_1200x1200.jpg">
+        <p>Rimless Frame</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://d26qov2vs4lxs.cloudfront.net/glasses/product-uploads/fz1032/pro_1_tint.jpg">
+        <p>Cat Eye Frame</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.gIeGfhXjvVIp0BojhR75XwHaHa">
+        <p>Sports Frame</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.CCTJ8ZyK2fCRKxEXFLtuTgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <p>Luxury Edition</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://th.bing.com/th/id/R.f1ee0a4836a5766c048ee46a7f96c649?rik=mRnHQ2ua1eaIXQ&riu=http%3a%2f%2fvseyewear.com%2fwp-content%2fuploads%2f2024%2f05%2fSingle-Vision-Lens.webp&ehk=pv6UkFrqi3Ywy1uyQO0XrzirD%2fY2iRxixefeaE7usLA%3d&risl=&pid=ImgRaw&r=0">
+        <p>Single Vision</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://eyeglass.com/cdn/shop/products/lens2.png?v=1559222415">
+        <p>Bifocal Lens</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://image.made-in-china.com/2f0j00jwhkobKcpJqY/1-56-Asp-Blue-Block-Hmc-Optical-Lens.jpg">
+        <p>Blue Block</p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://th.bing.com/th/id/R.594c78f3d1388134842f6ec8b11c093b?rik=obIpmz13BuC84Q&riu=http%3a%2f%2flensfactory.com%2fcdn%2fshop%2fproducts%2ffreeform-cr39-progressive-lens__76760.1384223461.800.800_1200x1200.jpg%3fv%3d1683922668&ehk=VyvHgtAgHdDldRHIhUU%2bxJbRaZ8kMJAm2UInHMtw20w%3d&risl=&pid=ImgRaw&r=0">
+        <p>Progressive </p>
+    </div>
+
+    <div class="frame-card">
+        <img src="https://www.universeoptical.com/uploads/Bluecut-lens-1.jpg">
+        <p>Blue Cut</p>
+    </div>
+
+</section>
+
+</body>
+</html>

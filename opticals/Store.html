@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Store - Rajesh Optical</title>
+
+<style>
+
+/* BODY */
+
+body{
+margin:0;
+padding-top:80px;
+font-family:'Segoe UI',sans-serif;
+background:#0d1b2a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:rgba(8,20,35,0.95);
+padding:15px 0;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+margin:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:url('https://images.unsplash.com/photo-1511499767150-a48a237f0083') center/cover;
+}
+
+.hero h2{
+font-size:36px;
+background:rgba(0,0,0,0.6);
+display:inline-block;
+padding:10px 20px;
+border-radius:10px;
+}
+
+/* SECTION */
+
+.section{
+width:90%;
+margin:auto;
+padding:60px 0;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:30px;
+}
+
+/* PRODUCT CARDS */
+
+.products{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+width:250px;
+padding:20px;
+border-radius:15px;
+text-align:center;
+backdrop-filter:blur(10px);
+transition:0.4s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.2);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-weight:bold;
+margin-top:10px;
+color:#00ffcc;
+}
+
+/* OFFER */
+
+.offer{
+background:#081423;
+text-align:center;
+padding:60px 20px;
+}
+
+.offer h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.offer p{
+font-size:20px;
+}
+
+/* WHY SECTION */
+
+.why-container{
+display:flex;
+flex-wrap:wrap;
+gap:30px;
+justify-content:center;
+}
+
+.why-card{
+background:rgba(255,255,255,0.1);
+width:280px;
+padding:25px;
+border-radius:15px;
+text-align:center;
+backdrop-filter:blur(10px);
+transition:0.4s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.why-card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.why-card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.2);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.products,.why-container{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<h1>Rajesh Optical</h1>
+
+<ul>
+<li><a href="landing.html">Home</a></li>
+<li><a href="About.html">About</a></li>
+<li><a href="Services.html">Services</a></li>
+<li><a href="Catalog.html">Catalog</a></li>
+<li><a href="Store.html">Store</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h2>Explore Frames for Every Style</h2>
+
+</div>
+
+<!-- KIDS -->
+
+<section class="section">
+
+<h2>Kids Collection (5-15 Years)</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/30ae0d83-2291-4ab2-a66a-a62f11f19ee5.__CR0,0,300,300_PT0_SX300_V1___.jpg">
+<h3>Flexible Cartoon Frame</h3>
+<p class="price">₹999</p>
+</div>
+
+<div class="card">
+<img src="https://image.made-in-china.com/2f0j00dBmGIEjJMScQ/Mango-Beauty-Oval-Children-Glasses-Frame.jpg">
+<h3>Lightweight Kids Frame</h3>
+<p class="price">₹1199</p>
+</div>
+
+<div class="card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.QJTqFexED88U_AH_yQemBwHaHa">
+<h3>Colorful Frame</h3>
+<p class="price">₹1299</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- TEENS -->
+
+<section class="section">
+
+<h2>Teens Collection (16-25 Years)</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://img.ltwebstatic.com/images3_pi/2020/04/30/15882277749820a8167dd1b1fcdef38efae39e5b9a_thumbnail_405x552.jpg">
+<h3>Transparent Frame</h3>
+<p class="price">₹1999</p>
+</div>
+
+<div class="card">
+<img src="https://cdn.leoptique.com/uploads/special/2020-05-14/5ebd037bde35b.jpg.webp">
+<h3>Classic Black</h3>
+<p class="price">₹1799</p>
+</div>
+
+<div class="card">
+<img src="https://image.made-in-china.com/2f0j00qGCkzNwWLjoU/Round-Circle-Clear-Lens-Women-Designer-Eyeglass-Optical-Frame-in-Tr-90.jpg">
+<h3>Round Stylish</h3>
+<p class="price">₹2199</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BEST SELLERS -->
+
+<section class="section">
+
+<h2>Best Selling Frames</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://eyenic.in/wp-content/uploads/2021/10/RON_4521-900x900.jpg">
+<h3>Executive Metal</h3>
+<p class="price">₹3999</p>
+</div>
+
+<div class="card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.IfylxbPdjoK888uyw9WPtgHaJR">
+<h3>Professional Rimless</h3>
+<p class="price">₹2999</p>
+</div>
+
+<div class="card">
+<img src="https://img.ltwebstatic.com/images3_spmp/2024/08/08/bb/1723115545bda5d4d384c82e6ef08a6eee0062e6b5_thumbnail_900x.jpg">
+<h3>Titanium Premium</h3>
+<p class="price">₹3499</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- LENS TECHNOLOGY -->
+
+<section class="section">
+
+<h2>Lens Technology</h2>
+
+<div class="products">
+
+<div class="card">
+<img src ="https://www.seeseeoptical.com/wp-content/uploads/2024/08/How-Blue-Cut-Lens-Works.jpg">
+<h3>Blue Light Glasses</h3>
+<p>Protects your eyes from harmful screen blue light.</p>
+<p class="price">₹1999</p>
+</div>
+
+<div class="card">
+<img src="https://nybkusa.com/cdn/shop/products/UV_protection_lens_2_b3c5797c-09d8-4f9a-b877-0ae88c34ea54_1024x1024.jpg?v=1540242589">
+<h3>UV Protection Lens</h3>
+<p>Blocks harmful ultraviolet rays from sunlight.</p>
+<p class="price">₹1499</p>
+</div>
+
+<div class="card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.T7QIsFG81ZVoEKGaoHIZ6gHaHa?w=800&h=800&rs=1&pid=ImgDetMain&o=7&rm=3">
+<h3>Progressive Lens</h3>
+<p>Clear vision for distance, intermediate and reading.</p>
+<p class="price">₹2499</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- OFFERS -->
+
+<section class="offer">
+
+<h2>Special Offers</h2>
+
+<p>Buy Frame + Lens and Get 20% OFF</p>
+<p>Free Eye Testing with Frame Purchase</p>
+
+</section>
+
+<!-- WHY CHOOSE -->
+
+<section class="section">
+
+<h2>Why Choose Rajesh Optical?</h2>
+
+<div class="why-container">
+
+<div class="why-card">
+<h3>Advanced Eye Testing</h3>
+<p>Modern digital eye testing equipment.</p>
+</div>
+
+<div class="why-card">
+<h3>Latest Frame Collections</h3>
+<p>Stylish frames for all age groups.</p>
+</div>
+
+<div class="why-card">
+<h3>Affordable Pricing</h3>
+<p>Premium eyewear at reasonable price.</p>
+</div>
+
+<div class="why-card">
+<h3>Experienced Staff</h3>
+<p>Professional consultation and fitting.</p>
+</div>
+
+<div class="why-card">
+<h3>3 Branches Support</h3>
+<p>Tirupattur, Uthangarai & Vaniyambadi.</p>
+</div>
+
+<div class="why-card">
+<h3>Customer Satisfaction</h3>
+<p>Your comfort and clarity is our priority.</p>
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const cards=document.querySelectorAll('.card,.why-card');
+
+function showOnScroll(){
+
+const triggerBottom=window.innerHeight*0.85;
+
+cards.forEach(card=>{
+
+const cardTop=card.getBoundingClientRect().top;
+
+if(cardTop<triggerBottom){
+
+card.classList.add('show');
+
+}
+
+});
+
+}
+
+window.addEventListener('scroll',showOnScroll);
+
+showOnScroll();
+
+</script>
+
+</body>
+</html>

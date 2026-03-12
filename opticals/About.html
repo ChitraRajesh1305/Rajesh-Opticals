@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - Rajesh Optical</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:#0d1b2a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:rgba(8,20,35,0.95);
+backdrop-filter:blur(8px);
+padding:25px 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+.logo{
+font-size:28px;
+font-weight:600;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+/* SECTION */
+
+.section{
+width:90%;
+margin:auto;
+padding:60px 0;
+}
+
+.about-row{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:80px;
+gap:50px;
+}
+
+.about-row.reverse{
+flex-direction:row-reverse;
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h1{
+font-size:38px;
+margin-bottom:25px;
+}
+
+.about-text p{
+font-size:18px;
+line-height:1.9;
+margin-bottom:15px;
+}
+
+.about-image{
+flex:1;
+}
+
+.about-image img{
+width:100%;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* STATS SECTION */
+
+.stats-section{
+background:#081423;
+padding:80px 0;
+}
+
+.stats-container{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+gap:40px;
+text-align:center;
+}
+
+.stat-box{
+background:rgba(255,255,255,0.08);
+padding:40px 50px;
+border-radius:15px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+min-width:220px;
+}
+
+.stat-box:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.15);
+}
+
+.stat-box h2{
+font-size:45px;
+color:#4f6df5;
+margin-bottom:10px;
+}
+
+.stat-box p{
+font-size:18px;
+}
+
+/* BRANCHES */
+
+.branches{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+margin-top:40px;
+}
+
+.branch-card{
+background:rgba(255,255,255,0.1);
+padding:30px;
+border-radius:15px;
+width:300px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+text-align:center;
+}
+
+.branch-card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.2);
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50%;
+font-size:24px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+header{
+padding:20px;
+}
+
+.about-row{
+flex-direction:column;
+}
+
+.about-row.reverse{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Rajesh Optical</div>
+
+<nav>
+<a href="landing.html">Home</a>
+<a href="services.html">Services</a>
+<a href="catalog.html">Catalog</a>
+<a href="About.html">About</a>
+<a href="Store.html">Store</a>
+</nav>
+
+</header>
+
+<!-- STATS SECTION -->
+
+<section class="stats-section">
+
+<div class="stats-container">
+
+<div class="stat-box">
+<h2 class="counter" data-target="1000">0</h2>
+<p>Happy Customers</p>
+</div>
+
+<div class="stat-box">
+<h2>★★★★★</h2>
+<p>Customer Rating</p>
+</div>
+
+<div class="stat-box">
+<h2 class="counter" data-target="2">0</h2>
+<p>Branches</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<!-- WHO WE ARE -->
+
+<div class="about-row">
+
+<div class="about-text">
+
+<h1>WHO WE ARE</h1>
+
+<p>
+Rajesh Optical is a trusted destination for premium eyewear and
+professional vision care services. With years of dedication
+in the optical industry, we focus on providing the perfect
+combination of style, comfort, and clarity.
+</p>
+
+<p>
+Our mission is to ensure that every customer experiences
+the best vision care with modern testing equipment,
+quality lenses, and stylish frames that suit
+different personalities and lifestyles.
+</p>
+
+<p>
+We believe eyewear is more than just a necessity.
+It is an important part of personal style and
+confidence, which is why we carefully curate
+collections that combine fashion and functionality.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="https://i.pinimg.com/originals/4b/e0/5d/4be05df0a5ce379f279f33a9773347f3.jpg">
+</div>
+
+</div>
+
+
+<!-- ADVANCED EYE CARE -->
+
+<div class="about-row reverse">
+
+<div class="about-text">
+
+<h1>ADVANCED EYE CARE</h1>
+
+<p>
+Our eye testing services are performed using
+modern computerized diagnostic systems that
+help detect vision problems accurately.
+</p>
+
+<p>
+We assist customers in identifying refractive errors,
+selecting correct lens prescriptions,
+and choosing lenses that improve visual comfort.
+</p>
+
+<p>
+Our professionals provide expert consultation
+for progressive lenses, anti-glare lenses,
+blue light protection glasses, and
+customized vision solutions.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="https://insightfuleyecare.com.au/wp-content/uploads/2021/05/eyetesting.jpg">
+</div>
+
+</div>
+
+
+<!-- ADVANCEMENTS -->
+
+<div class="about-row">
+
+<div class="about-text">
+
+<h1>OUR ADVANCEMENTS</h1>
+
+<p>
+Rajesh Optical continuously adopts the latest
+advancements in optical technology to ensure
+customers receive high-quality eyewear solutions.
+</p>
+
+<p>
+We provide advanced lenses including
+high-index lenses, UV protection lenses,
+anti-reflective coated lenses,
+and blue light filtering glasses.
+</p>
+
+<p>
+Our frame collections include titanium frames,
+fiber frames, lightweight metal frames,
+and flexible designs that provide durability
+and superior comfort.
+</p>
+
+</div>
+
+<div class="about-image">
+<img src="https://tse4.mm.bing.net/th/id/OIP.OYJA1NO403XSiwl79BogggHaFu?w=775&h=600&rs=1&pid=ImgDetMain&o=7&rm=3">
+</div>
+
+</div>
+
+</section>
+
+<!-- TECHNOLOGY --> 
+ <div class="about-row reverse"> <div class="about-text"> <h1>TECHNOLOGY & EQUIPMENT WE USE</h1> 
+    <p> We use advanced digital Auto Refractometers, Digital Vision Analyzers, Lensometers, and automated lens edging machines to ensure perfect lens fitting and alignment. </p> 
+    <p> Our computerized systems help in accurate pupil distance measurement and high precision lens cutting. </p> 
+    <p> By combining professional expertise with modern technology, we deliver superior optical care for every customer. </p> 
+</div> 
+<div class="about-image"> 
+    <img src="https://tse3.mm.bing.net/th/id/OIP.x7H72QXBpgJZtceyNp1ArQHaEH?rs=1&pid=ImgDetMain&o=7&rm=3"> 
+</div> 
+</div>
+
+
+
+<section class="section">
+
+<h1 style="text-align:center;margin-bottom:40px;">OUR BRANCHES</h1>
+
+<div class="branches">
+
+<div class="branch-card">
+<h3>TIRUPATTUR</h3>
+<p>New Bus Stand Area</p>
+<p>Providing complete eye testing and premium eyewear collections.</p>
+</div>
+
+<div class="branch-card">
+<h3>UTHANGARAI</h3>
+<p>Opposite Panchayat Office</p>
+<p>Offering professional consultation and advanced lens solutions.</p>
+</div>
+
+<div class="branch-card">
+<h3>VANIYAMBADI</h3>
+<p>Main Town Location</p>
+<p>Serving customers with trusted eye care services and stylish frames.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- WHATSAPP -->
+
+<a href="https://wa.me/919999999999" class="whatsapp" target="_blank">💬</a>
+
+
+<script>
+
+const counters=document.querySelectorAll('.counter');
+
+counters.forEach(counter=>{
+
+counter.innerText='0';
+
+const updateCounter=()=>{
+
+const target=+counter.getAttribute('data-target');
+
+const c=+counter.innerText;
+
+const increment=target/200;
+
+if(c<target){
+
+counter.innerText=`${Math.ceil(c+increment)}`;
+
+setTimeout(updateCounter,10);
+
+}
+
+else{
+
+counter.innerText=target+"+";
+
+}
+
+};
+
+updateCounter();
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajesh Optical - Services</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#0d1b2a;
+color:white;
+}
+
+/* HEADER */
+
+header{
+background:rgba(8,20,35,0.95);
+backdrop-filter:blur(8px);
+padding:25px 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 4px 15px rgba(0,0,0,0.4);
+}
+
+.logo{
+font-size:28px;
+font-weight:600;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:16px;
+}
+
+.contact-btn{
+padding:10px 20px;
+background:#4f6df5;
+border:none;
+border-radius:25px;
+color:white;
+cursor:pointer;
+}
+
+/* PAGE TITLE */
+
+.page-title{
+text-align:center;
+padding:60px 20px 30px;
+}
+
+.page-title h1{
+font-size:45px;
+}
+
+/* SERVICES GRID */
+
+.services{
+padding:50px 80px 100px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:40px;
+}
+
+
+/* CARD */
+
+.flip-card{
+background:transparent;
+width:100%;
+height:360px;
+perspective:1000px;
+}
+
+.flip-card-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.8s;
+transform-style:preserve-3d;
+}
+
+.flip-card.flipped .flip-card-inner{
+transform:rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back{
+position:absolute;
+width:100%;
+height:100%;
+backface-visibility:hidden;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* FRONT */
+
+.flip-card-front img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* ARROW BUTTON */
+
+.flip-btn{
+position:absolute;
+bottom:15px;
+right:15px;
+background:white;
+color:#0d1b2a;
+width:40px;
+height:40px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* BACK */
+
+.flip-card-back{
+background:#1ea0e9;
+transform:rotateY(180deg);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:25px;
+text-align:center;
+}
+
+.flip-card-back h3{
+margin-bottom:15px;
+font-size:22px;
+}
+
+.flip-card-back p{
+font-size:15px;
+line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Rajesh Optical</div>
+
+<nav>
+<a href="landing.html">Home</a>
+<a href="About.html">About</a>
+<a href="services.html">Services</a>
+<a href="catalog.html">Catalog</a>
+<a href="store.html">Store</a>
+</nav>
+
+<button class="contact-btn">Contact Us</button>
+
+</header>
+
+
+<div class="page-title">
+<h1>Our Services</h1>
+</div>
+
+
+<section class="services">
+
+<!-- Eye Testing -->
+
+<div class="flip-card">
+
+<div class="flip-card-inner">
+
+<div class="flip-card-front">
+<img src="https://www.carecredit.com/sites/cc/image/types-eye-tests.jpg">
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+<div class="flip-card-back">
+<h3>👁 Eye Testing</h3>
+<p>
+At Rajesh Optical we provide accurate computerized eye testing using modern diagnostic technology. 
+Our vision experts analyze your eyesight carefully and recommend the best corrective solutions 
+to ensure comfortable and clear vision for daily activities.
+</p>
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Spectacle Services -->
+
+<div class="flip-card">
+
+<div class="flip-card-inner">
+
+<div class="flip-card-front">
+<img src="https://images.squarespace-cdn.com/content/v1/63d7b96d650cf126ebcf1b62/882c93cd-7bca-41ac-b53c-1132b382bb75/optometrist-frame-adjustments.jpg">
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+<div class="flip-card-back">
+<h3>👓 Spectacle Services</h3>
+<p>
+We offer a wide range of stylish and comfortable spectacle frames for all age groups. 
+Our experts help customers select the perfect frame and lens combination that matches 
+their face shape, lifestyle, and vision needs.
+</p>
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Contact Lenses -->
+
+<div class="flip-card">
+
+<div class="flip-card-inner">
+
+<div class="flip-card-front">
+<img src="https://tse1.explicit.bing.net/th/id/OIP.3TnAxgyJt97x8eQ7fTggTQHaGH?rs=1&pid=ImgDetMain&o=7&rm=3">
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+<div class="flip-card-back">
+<h3>🔵 Contact Lenses</h3>
+<p>
+Rajesh Optical provides professional contact lens consultation and fitting services. 
+We guide customers through safe usage, cleaning techniques, and proper maintenance 
+to ensure comfort and eye safety.
+</p>
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- After Sales -->
+
+<div class="flip-card">
+
+<div class="flip-card-inner">
+
+<div class="flip-card-front">
+<img src="https://tse4.mm.bing.net/th/id/OIP.HbA7Rl3kRi5LLNitoNAPCQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+<div class="flip-card-back">
+<h3>🛠 After Sales Support</h3>
+<p>
+Customer satisfaction is our priority. We provide free frame adjustments, 
+cleaning, minor repairs, and continuous support to make sure your glasses 
+stay comfortable and durable for everyday use.
+</p>
+
+<div class="flip-btn">➜</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<script>
+
+document.querySelectorAll(".flip-btn").forEach(btn=>{
+btn.addEventListener("click", function(e){
+
+e.stopPropagation();
+
+const card = this.closest(".flip-card");
+
+card.classList.toggle("flipped");
+
+});
+});
+
+</script>
+
+</body>
+</html>
